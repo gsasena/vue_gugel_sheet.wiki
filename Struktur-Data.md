@@ -2,7 +2,7 @@
 
 Agar aplikasi berjalan dengan lancar, format kolom pada Google Sheet tidak boleh diubah sembarangan. Berikut adalah panduan pengisian datanya.
 
-### Tabel Kolom (Header)
+### 🔲 Tabel Kolom (Header)
 
 Pastikan baris pertama (Row 1) pada Google Sheet Anda memiliki header berikut:
 
@@ -18,7 +18,7 @@ Pastikan baris pertama (Row 1) pada Google Sheet Anda memiliki header berikut:
 
 > ⚠️ **Penting:** Penulisan nama header (huruf besar/kecil) sangat berpengaruh saat pengambilan data di kodingan Vue.js. Pastikan konsisten!
 
-### Contoh Data Dummy
+### 🧮 Contoh Data Dummy
 
 ```csv
  ______________________________________________________________________________________________________________________
