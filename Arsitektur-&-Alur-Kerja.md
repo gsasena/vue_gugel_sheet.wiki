@@ -4,7 +4,7 @@
 
 Bagi Anda yang baru belajar, berikut adalah penjelasan sederhana bagaimana aplikasi ini bekerja menampilkan data dari Excel (Google Sheet) ke Website.
 
-### Konsep "Google Sheets sebagai JSON"
+### 📋 Konsep "Google Sheets sebagai JSON"
 
 Aplikasi ini tidak menggunakan database tradisional seperti MySQL. Alurnya adalah sebagai berikut:
 
@@ -13,7 +13,7 @@ Aplikasi ini tidak menggunakan database tradisional seperti MySQL. Alurnya adala
 3.  Google Sheets mengirimkan data dalam format **JSON**.
 4.  Website mengolah JSON tersebut menjadi **Tabel** dan **Grafik**.
 
-### Alur Data (Data Flow)
+### 🎢 Alur Data (Data Flow)
 
 1.  **Input:** Data Kecamatan, Desa, Puskesmas, dan jumlah balita dimasukkan ke Google Sheet.
 2.  **Fetch:** Aplikasi Vue.js melakukan `GET Request` saat halaman dibuka.
