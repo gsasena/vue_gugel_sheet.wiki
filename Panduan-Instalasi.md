@@ -60,3 +60,15 @@ nama-projek/
 VUE_APP_SHEET_ID=masukkan_id_spreadsheet_disini
 VUE_APP_API_KEY=masukkan_api_key_disini
 ```
+
+## 4. Menjalankan Aplikasi
+Setelah instalasi dan konfigurasi selesai, jalankan server lokal dengan perintah:
+``` npm run serve ```
+
+Jika berhasil, terminal akan menampilkan pesan sukses dan alamat akses, biasanya:
+`` App running at: > Local: http://localhost:8080/ ``
+
+Silakan buka browser (Chrome/Firefox) dan akses alamat tersebut untuk melihat Dashboard.
+
+
+
