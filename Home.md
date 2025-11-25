@@ -20,3 +20,13 @@ Proyek ini adalah aplikasi web berbasis **Vue.js** yang bertujuan untuk memvisua
 * **Styling:** CSS / Bootstrap / Tailwind (Sesuaikan dengan yang Anda pakai)
 
 > **Tujuan Projek:** Memberikan wawasan data yang mudah dipahami untuk membantu pemantauan kesehatan balita di wilayah terkait.
+
+
+
+
+
+### 🔒 Disclaimer & Privasi Data
+Data yang ditampilkan dalam repositori ini hanyalah **Data Dummy (Contoh)** untuk keperluan simulasi dan pembelajaran sistem.
+* Tidak ada data asli balita (Nama/NIK) yang dipublikasikan.
+* Data ini tidak merepresentasikan kondisi stunting aktual di wilayah terkait secara akurat.
+* Sumber data simulasi: Google Sheets Publik.
